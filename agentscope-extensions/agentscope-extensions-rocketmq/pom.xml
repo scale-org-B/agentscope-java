@@ -33,7 +33,7 @@
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <rocketmq-client.version>5.2.0</rocketmq-client.version>
+        <rocketmq-client.version>5.2.2</rocketmq-client.version>
         <fastjson.version>1.2.83_noneautotype</fastjson.version>
         <a2a-sdk.version>0.3.3.Final</a2a-sdk.version>
         <rocketmq-a2a.version>1.0.9</rocketmq-a2a.version>
